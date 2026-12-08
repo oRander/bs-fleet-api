@@ -1,4 +1,4 @@
-# 🚚 BS Fleet API
+# BS Fleet API
 
 ![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -7,9 +7,9 @@
 
 API REST do projeto **BS Fleet**, desenvolvida com Spring Boot.
 
-> 🚧 Projeto em desenvolvimento: a estrutura base está pronta e os recursos da API estão sendo implementados.
+> Projeto em desenvolvimento: a estrutura base está pronta e os recursos da API estão sendo implementados.
 
-## 🔧 Tecnologias
+## Tecnologias
 
 - **Java 25**
 - **Spring Boot 4.1** (Web MVC, Data JPA, Validation)
@@ -18,7 +18,7 @@ API REST do projeto **BS Fleet**, desenvolvida com Spring Boot.
 - **springdoc-openapi** para documentação automática (Swagger UI)
 - **Maven** (com Maven Wrapper)
 
-## 🚀 Como rodar
+## Como rodar
 
 Pré-requisitos: JDK 25 e um PostgreSQL acessível.
 
@@ -38,7 +38,7 @@ Pré-requisitos: JDK 25 e um PostgreSQL acessível.
 
 3. Acesse a documentação da API em http://localhost:8080/swagger-ui.html
 
-## 🧪 Testes
+## Testes
 
 ```bash
 ./mvnw test
